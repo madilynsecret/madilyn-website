@@ -297,3 +297,6 @@ footer{background:var(--hull);padding:3.2rem 0 2.6rem;border-top:1px solid var(-
 .tool-band .tb-demo b{display:block;color:var(--gold-hi);font-size:var(--fs-h3);font-weight:500}
 .tool-band .tb-demo span.k{opacity:.7}
 .tool-wrap{padding:2.2rem 0 0}
+
+/* package prices */
+#packages .num{font-size:var(--fs-h3);letter-spacing:.04em;margin-bottom:.6rem}
