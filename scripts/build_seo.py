@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """สร้าง JSON-LD และหน้าอังกฤษถาวร (/en/...) จากหน้าสองภาษา
 
-วิธีใช้:  python3 scripts/build_seo.py          หลังแก้ index.html, services.html หรือ faq.html
+วิธีใช้:  python3 scripts/build_seo.py          หลังแก้ index.html, services.html, products.html หรือ faq.html
          python3 scripts/build_seo.py --check   ตรวจว่าไฟล์ที่สร้างไว้ยังตรงกับต้นฉบับ (ไม่เขียนไฟล์)
 
 อย่าแก้ไฟล์ใน en/ โดยตรง — แก้ที่หน้าสองภาษา แล้วรันสคริปต์นี้
@@ -32,6 +32,11 @@ PAGES = {
         "th": "/faq", "en": "/en/faq",
         "title": "FAQ: importing to and exporting from Thailand | Madilyn's Secret",
         "desc": "Direct answers on customs clearance, HS codes, Thai FDA permits, product sourcing, Nan coffee and the Import & Export Academy.",
+    },
+    "products.html": {
+        "th": "/products", "en": "/en/products",
+        "title": "Nan coffee, dried fruit and honeycomb from Thailand | Madilyn's Secret",
+        "desc": "Green and roasted coffee from Nan province, dried fruit and honeycomb, sourced in Thailand to business buyers' specifications. Email for a quote.",
     },
 }
 
@@ -110,6 +115,15 @@ def service_items(body, lang):
     return items
 
 
+def product_list(body, lang, url):
+    """รายการสินค้าเป็น ItemList (ไม่ใช้ Product เพราะยังไม่มีราคาหรือรีวิวให้ระบุ)"""
+    items = [{"@type": "ListItem", "position": n, "url": f"{url}#{pid}",
+              "name": plain(re.search(r"<h2>(.*?)</h2>", pick(block, lang), re.S).group(1))}
+             for n, (pid, block) in enumerate(re.findall(
+                 r'<article data-product="([^"]+)"[^>]*>(.*?)</article>', body, re.S), 1)]
+    return [{"@type": "ItemList", "@id": f"{url}#products", "itemListElement": items}] if items else []
+
+
 def seo_block(name, body, lang):
     cfg = PAGES[name]
     url = SITE + cfg[lang]
@@ -118,7 +132,7 @@ def seo_block(name, body, lang):
         graph.append({"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/",
                       "name": "Madilyn's Secret", "inLanguage": ["th", "en"],
                       "publisher": {"@id": ORG["@id"]}})
-    graph += service_items(body, lang)
+    graph += service_items(body, lang) + product_list(body, lang, url)
     faqs = faq_items(body, lang)
     if faqs:
         graph.append({"@type": "FAQPage", "@id": f"{url}#faqpage", "url": url,
