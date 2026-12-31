@@ -8,7 +8,19 @@
 ------------------------------------------------------------ */
 (function () {
   var params = new URLSearchParams(location.search);
-  var lang = params.get("lang") === "en" ? "en" : "th";
+  // หน้าใน /en/ เป็นภาษาอังกฤษถาวร (สร้างจาก scripts/build_seo.py)
+  var fixed = document.documentElement.getAttribute("data-fixed-lang");
+  var lang = fixed || (params.get("lang") === "en" ? "en" : "th");
+
+  // หน้าที่มีฉบับอังกฤษแยก: ใช้ URL นั้นแทน ?lang=en
+  function altPath(l) {
+    var link = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    return link ? new URL(link.href).pathname : null;
+  }
+  if (!fixed && lang === "en" && altPath("en")) {
+    location.replace(altPath("en") + location.hash);
+    return;
+  }
 
   document.documentElement.setAttribute("lang", lang);
 
@@ -16,6 +28,10 @@
   document.querySelectorAll(".langsw button").forEach(function (b) {
     b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     b.addEventListener("click", function () {
+      if (altPath(b.dataset.lang)) {
+        location.href = altPath(b.dataset.lang) + location.hash;
+        return;
+      }
       var u = new URL(location.href);
       if (b.dataset.lang === "en") u.searchParams.set("lang", "en");
       else u.searchParams.delete("lang");
@@ -25,18 +41,23 @@
 
   // พาภาษาติดไปกับลิงก์ภายในเว็บด้วย
   if (lang === "en") {
-    document.querySelectorAll('a[href$=".html"], a[href^="./"]').forEach(function (a) {
+    document.querySelectorAll('a[href*=".html"], a[href^="./"]').forEach(function (a) {
       var href = a.getAttribute("href");
       if (!href || href.indexOf("//") === 0 || href.indexOf("http") === 0) return;
-      a.setAttribute("href", href + (href.indexOf("?") > -1 ? "&" : "?") + "lang=en");
+      var parts = href.split("#");
+      a.setAttribute("href", parts[0] + (parts[0].indexOf("?") > -1 ? "&" : "?") + "lang=en" +
+        (parts[1] ? "#" + parts[1] : ""));
     });
   }
 
   // เน้นเมนูของหน้าปัจจุบัน
-  var here = location.pathname.split("/").pop() || "index.html";
+  // Cloudflare ตัด .html ออกจาก URL จึงเทียบแบบไม่มีนามสกุล
+  function pageName(path) {
+    return path.split(/[?#]/)[0].split("/").pop().replace(/\.html$/, "") || "index";
+  }
+  var here = pageName(location.pathname);
   document.querySelectorAll("a.navlink").forEach(function (a) {
-    var target = a.getAttribute("href").split("?")[0];
-    if (target === here) a.setAttribute("aria-current", "page");
+    if (pageName(a.getAttribute("href")) === here) a.setAttribute("aria-current", "page");
   });
 })();
 

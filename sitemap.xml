@@ -2,48 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://madilynsecret.com/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/services.html</loc>
+    <loc>https://madilynsecret.com/services</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madilynsecret.com/faq</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madilynsecret.com/en/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madilynsecret.com/en/services</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madilynsecret.com/en/faq</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://madilynsecret.com/academy</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/academy.html</loc>
-    <lastmod>2026-08-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://madilynsecret.com/landed-cost.html</loc>
+    <loc>https://madilynsecret.com/landed-cost</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/articles.html</loc>
+    <loc>https://madilynsecret.com/articles</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/article-hs-code.html</loc>
+    <loc>https://madilynsecret.com/article-hs-code</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/article-incoterms.html</loc>
+    <loc>https://madilynsecret.com/article-incoterms</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://madilynsecret.com/article-fda.html</loc>
+    <loc>https://madilynsecret.com/article-fda</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -54,133 +78,133 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-module-1.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-module-1</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-module-2.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-module-2</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-module-3.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-module-3</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-module-4.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-module-4</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-module-5.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-module-5</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-1-overview.html</loc>
+<loc>https://madilynsecret.com/academy/school-1-overview</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-2-export.html</loc>
+<loc>https://madilynsecret.com/academy/school-2-export</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-3-dictionary.html</loc>
+<loc>https://madilynsecret.com/academy/school-3-dictionary</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-agriculture.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-agriculture</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-factory.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-factory</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-fda.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-fda</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-livestock.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-livestock</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-overview.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-overview</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-4-tisi.html</loc>
+<loc>https://madilynsecret.com/academy/school-4-tisi</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-5-cambodia.html</loc>
+<loc>https://madilynsecret.com/academy/school-5-cambodia</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-5-china.html</loc>
+<loc>https://madilynsecret.com/academy/school-5-china</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-5-laos.html</loc>
+<loc>https://madilynsecret.com/academy/school-5-laos</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-5-malaysia.html</loc>
+<loc>https://madilynsecret.com/academy/school-5-malaysia</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-5-overview.html</loc>
+<loc>https://madilynsecret.com/academy/school-5-overview</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-6-industry.html</loc>
+<loc>https://madilynsecret.com/academy/school-6-industry</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-7-business-skills.html</loc>
+<loc>https://madilynsecret.com/academy/school-7-business-skills</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-8-case-001.html</loc>
+<loc>https://madilynsecret.com/academy/school-8-case-001</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-8-case-002.html</loc>
+<loc>https://madilynsecret.com/academy/school-8-case-002</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-8-case-003.html</loc>
+<loc>https://madilynsecret.com/academy/school-8-case-003</loc>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://madilynsecret.com/academy/school-8-overview.html</loc>
+<loc>https://madilynsecret.com/academy/school-8-overview</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <!-- BLOG:START -->
 <url>
-<loc>https://madilynsecret.com/blog/ct-cus-0001.html</loc>
+<loc>https://madilynsecret.com/blog/ct-cus-0001</loc>
 <lastmod>2026-10-06</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>

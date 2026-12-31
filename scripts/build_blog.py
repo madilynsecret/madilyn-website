@@ -121,7 +121,7 @@ def build(rec):
         "headline": rec["title"], "description": rec["summary"],
         "inLanguage": "th", "dateModified": rec["updated"],
         "datePublished": rec.get("published", rec["updated"]),
-        "mainEntityOfPage": f"https://madilynsecret.com/blog/{slug}.html",
+        "mainEntityOfPage": f"https://madilynsecret.com/blog/{slug}",
         "image": "https://madilynsecret.com/og-image.png",
         "author": {"@type": "Organization", "name": "Madilyn's Secret Academy"},
         "publisher": {"@type": "Organization", "name": "Madilyn's Secret (Thailand) Co., Ltd.",
@@ -266,7 +266,7 @@ def update_listing(posts):
                                    "<!-- BLOG:START -->", "<!-- BLOG:END -->", cards + "\n      "),
                    encoding="utf-8")
     urls = "".join(
-        f'\n<url>\n<loc>https://madilynsecret.com/blog/{p["content_id"].lower()}.html</loc>'
+        f'\n<url>\n<loc>https://madilynsecret.com/blog/{p["content_id"].lower()}</loc>'
         f'\n<lastmod>{p["updated"]}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.7</priority>\n</url>'
         for p in posts)
     sm = ROOT / "sitemap.xml"
