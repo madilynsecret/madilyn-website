@@ -14,6 +14,7 @@ https://www.madilynsecret.com/*   https://madilynsecret.com/:splat   301
 /about-us           /services.html   301
 /service            /services.html   301
 /our-services       /services.html   301
+/import-services    /services        301
 /contact            /services.html#quote      301
 /contact-us         /services.html#quote      301
 /blog               /academy.html    301
