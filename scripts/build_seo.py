@@ -21,17 +21,17 @@ PAGES = {
     "index.html": {
         "th": "/", "en": "/en/",
         "title": "Thailand import, export, customs and sourcing | Madilyn's Secret",
-        "desc": "Madilyn's Secret (Thailand) Co., Ltd. helps businesses with import and export, customs paperwork, HS codes, Thai FDA permits, medical consumables and sourcing.",
+        "desc": "Madilyn's Secret (Thailand) Co., Ltd. helps businesses with import and export, customs paperwork, HS codes, Thai FDA permits and product sourcing.",
     },
     "services.html": {
         "th": "/services", "en": "/en/services",
         "title": "Import, export, customs and Thai FDA services | Madilyn's Secret",
-        "desc": "Customs clearance, HS code checks, import permits and Thai FDA filings, freight, medical consumables, Thai product sourcing and trade education.",
+        "desc": "Customs clearance, HS code checks, import permits and Thai FDA filings, freight, product sourcing and trade education.",
     },
     "faq.html": {
         "th": "/faq", "en": "/en/faq",
         "title": "FAQ: importing to and exporting from Thailand | Madilyn's Secret",
-        "desc": "Direct answers on customs clearance, HS codes, Thai FDA permits, medical consumables, Thai product sourcing, pricing and how to get started.",
+        "desc": "Direct answers on customs clearance, HS codes, Thai FDA permits, product sourcing, Nan coffee and the Import & Export Academy.",
     },
 }
 
@@ -58,7 +58,7 @@ ORG = {
     "sameAs": ["https://www.facebook.com/madilynsecretimportexport",
                "https://www.instagram.com/madilynsecret/"],
     "knowsAbout": ["Import and export in Thailand", "Thai customs clearance", "HS code classification",
-                   "Thai FDA import licensing", "Medical consumables", "B2B product sourcing",
+                   "Thai FDA import licensing", "B2B product sourcing", "Nan coffee",
                    "Incoterms 2020", "Trade education"],
 }
 
